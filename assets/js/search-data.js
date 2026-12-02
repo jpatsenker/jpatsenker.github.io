@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "My research/work experience, and skills- I currently specialize in diffusion models, computer vision and diffusion geometry, but am interested in various problems with complex data, where stochastic systems and optimization come into play.",
+          description: "Research scientist working on synthetic data, agentic benchmarks and LLM evaluation for foundation models, with a background in generative modeling and diffusion score estimation.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -54,18 +54,21 @@ ninja.data = [{
           section: "News",},{id: "news-new-pre-print-available",
           title: 'New  pre-print  available!',
           description: "",
-          section: "News",},{id: "news-on-the-market-looking-for-industry-positions-such-as-machine-learning-researcher-scientist-machine-learning-engineer-data-scientist-quantitative-researcher-and-other-related-roles",
-          title: 'On the market, looking for industry positions such as Machine Learning Researcher/Scientist, Machine...',
-          description: "",
           section: "News",},{id: "news-paper-accepted-to-aistats-2026",
           title: 'Paper  accepted to AISTATS 2026!',
+          description: "",
+          section: "News",},{id: "news-completed-my-phd-in-applied-mathematics-at-yale-university",
+          title: 'Completed my PhD in Applied Mathematics at Yale University!',
+          description: "",
+          section: "News",},{id: "news-joined-amazon-fai-evals-amp-amp-benchmarks-science-in-boston-as-a-research-scientist-ii-working-on-synthetic-data-agentic-benchmarks-and-llm-evaluation-for-foundation-models",
+          title: 'Joined Amazon FAI (Evals &amp;amp;amp; Benchmarks Science) in Boston as a Research Scientist...',
           description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%6A%6F%6E%61%74%68%61%6E.%70%61%74%73%65%6E%6B%65%72@%79%61%6C%65.%65%64%75", "_blank");
+          window.open("mailto:%6A%6F%6E%61%74%68%61%6E.%70%61%74%73%65%6E%6B%65%72@%67%6D%61%69%6C.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-github',

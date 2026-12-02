@@ -5,7 +5,7 @@ title: cv
 nav: true
 nav_order: 5
 cv_pdf: cv.pdf # you can also use external links here
-description: My research/work experience, and skills- I currently specialize in diffusion models, computer vision and diffusion geometry, but am interested in various problems with complex data, where stochastic systems and optimization come into play.
+description: Research scientist working on synthetic data, agentic benchmarks and LLM evaluation for foundation models, with a background in generative modeling and diffusion score estimation.
 toc:
   sidebar: left
 ---

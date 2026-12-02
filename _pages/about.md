@@ -2,16 +2,14 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://applied.math.yale.edu/people/jonathan-patsenker'> Applied Mathematics, Yale University </a>
+subtitle: Research Scientist II, Amazon FAI &middot; Boston, MA
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>LOM 227</p>
-    <p>12 Hillhouse Ave.</p>
-    <p>New Haven, CT, 06511</p>
+    <p>Boston, MA</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -27,12 +25,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a PhD Candidate in Applied Mathematics at Yale University, seeking opportunities in industry in machine learning as well as data science, and quantitative research.
+I am a Research Scientist at Amazon FAI (Evals & Benchmarks Science), where I build synthetic data pipelines, agentic benchmarks and LLM evaluation methods for foundation models, several of which are in production. I hold a PhD in Applied Mathematics from Yale University, and have spent 7+ years working on generative modeling, diffusion score estimation and large-scale data pipelines.
 
-My research focuses on methods for organizing and understanding large, complex datasets: developing ways to extract meaningful structure that supports both automation and scientifically rigorous inference. I’ve worked with diverse data modalities, including natural and medical images, low-rank tensors, and amino-acid sequences. I’m particularly drawn to datasets that pose unique computational challenges and open avenues for new algorithmic or mechanistic insights.
+At Amazon, my work spans the evaluation and data stack for LLMs: LLM-based synthetic data generation for testing and training (reasoning, instruction following, coding and structured output); a multi-turn, τ²-bench-style agentic benchmark with a user simulator, tool suite and task generator tuned to target difficulty and discrimination profiles via multidimensional item response theory; meta-evaluation methods that make LLM-as-a-judge rubrics more reliable; causal-inference-based failure analysis; and surprisal-based memorization and overfitting detection.
 
-Recently, my work has centered on the theory and guidance of diffusion models. I study how these models organize data, and how that organization relates to the intrinsic geometry of the data itself. My goal is to leverage this understanding to make generative diffusion models more interpretable and principled, combining theoretical perspectives with practical guidance methods.
+During my PhD in the <a href="https://medicine.yale.edu/lab/kluger/">Kluger Lab</a>, I studied the theory and practice of diffusion models: how denoisers generalize in terms of the intrinsic (rather than ambient) dimension of data, fast and noise-robust diffusion-based inverse problem solvers (<a href="https://arxiv.org/abs/2508.02964">AISTATS 2026</a>), alignment of text-to-image models after unlearning (NeurIPS 2024), and fine-tuning protein language models for antigen-specificity prediction (PLOS Comp. Bio. 2025). I also interned with the technical development team at <a href="https://www.modernatx.com/en-US">Moderna</a>, building a pipeline that combined deep transfer learning and diffusion geometry to automate analysis of high-throughput CryoEM data.
 
-I have also interned with technical development teams at <a href="https://www.modernatx.com/en-US">Moderna</a>, where I developed and implemented computer vision and automation methods for high-throughput industrial processes—focused on delivering accurate, interpretable, and efficient solutions.
-
-In my free time, I play piano and <a href=""> produce music</a>.
+In my free time, I play piano and produce music.
